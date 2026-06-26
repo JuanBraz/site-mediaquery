@@ -1,0 +1,305 @@
+<!-- ============================================================
+     selecionado.html — Bistrô da Serra · Detalhes do Prato
+     ============================================================ -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hambúrguer Artesanal Supremo — Detalhes do prato no Bistrô da Serra.">
+  <title>Hambúrguer Artesanal Supremo — Bistrô da Serra</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar-bistro" aria-label="Navegação principal">
+    <div class="container">
+      <div class="navbar-inner">
+        <a class="navbar-brand" href="./index.html">
+          <i class="bi bi-egg-fried"></i>
+          <div>Bistrô da Serra<span>Cozinha Artesanal</span></div>
+        </a>
+
+        <button class="navbar-toggler" id="menuToggler" aria-label="Abrir menu" aria-expanded="false" aria-controls="menuNav">
+          <i class="bi bi-list"></i>
+        </button>
+
+        <ul class="nav-menu" id="menuNav">
+          <li><a class="nav-link" href="./index.html#inicio">Início</a></li>
+          <li><a class="nav-link" href="./index.html#cardapio">Cardápio</a></li>
+          <li><a class="nav-link" href="./index.html#depoimentos">Depoimentos</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="detalhe-section" aria-label="Detalhes do prato selecionado">
+      <div class="container">
+
+        <!-- Breadcrumb -->
+        <nav aria-label="Navegação estrutural">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="./index.html"><i class="bi bi-house me-1"></i>Início</a></li>
+            <li class="breadcrumb-item"><a href="./index.html#cardapio">Cardápio</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Hambúrguer Artesanal Supremo</li>
+          </ol>
+        </nav>
+
+        <!-- Grid: Imagem + Informações -->
+        <div class="detalhe-grid">
+
+          <!-- Coluna: Imagem -->
+          <div>
+            <div class="detalhe-img-wrap">
+              <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=900&q=85"
+                   alt="Hambúrguer Artesanal Supremo do Bistrô da Serra" loading="eager">
+            </div>
+            <!-- Miniaturas -->
+            <div class="detalhe-miniaturas">
+              <div class="detalhe-miniatura" style="border:1px solid var(--cor-dourado);">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=150&q=70" alt="Vista 1">
+              </div>
+              <div class="detalhe-miniatura" style="border:1px solid rgba(200,150,62,0.3);">
+                <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=150&q=70" alt="Vista 2">
+              </div>
+              <div class="detalhe-miniatura" style="border:1px solid rgba(200,150,62,0.3);">
+                <img src="https://images.unsplash.com/photo-1586816001966-79b736744398?w=150&q=70" alt="Vista 3">
+              </div>
+              <div class="detalhe-miniatura-mais">
+                <span>+4 fotos</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Coluna: Informações -->
+          <div>
+            <p class="detalhe-categoria"><i class="bi bi-tag me-1"></i>Lanches · Especiais da Casa</p>
+            <h1 class="detalhe-titulo">Hambúrguer Artesanal<br><em style="font-style:italic;color:var(--cor-dourado);">Supremo</em></h1>
+
+            <div class="detalhe-rating">
+              <div class="estrelas">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+              </div>
+              <span>4,8 · 214 avaliações</span>
+            </div>
+
+            <div class="detalhe-preco-wrap">
+              <span class="detalhe-preco">R$ 52,00</span>
+              <span class="detalhe-preco-label">por unidade</span>
+            </div>
+
+            <p class="detalhe-desc">
+              O nosso carro-chefe é uma obra de arte entre pães. Começamos com um blend exclusivo de
+              <strong style="color:var(--cor-creme);">80% costela e 20% acém</strong> moído fresquinho diariamente,
+              formando um smash burger de 200g com interior suculento e casquinha levemente crocante.
+            </p>
+            <p class="detalhe-desc">
+              Por cima, uma generosa fatia de <strong style="color:var(--cor-creme);">queijo brie</strong> derretida lentamente,
+              geleia artesanal de pimenta jalapeño com mel de abelhas nativas da Serra e cebola caramelizada por 45 minutos.
+              Tudo isso em um <strong style="color:var(--cor-creme);">pão brioche</strong> tostado na manteiga.
+            </p>
+
+            <div class="detalhe-ingredientes">
+              <h5><i class="bi bi-list-check me-2"></i>Ingredientes</h5>
+              <div>
+                <span class="ingrediente-tag">Blend Costela + Acém (200g)</span>
+                <span class="ingrediente-tag">Queijo Brie</span>
+                <span class="ingrediente-tag">Pão Brioche</span>
+                <span class="ingrediente-tag">Geleia de Pimenta Jalapeño</span>
+                <span class="ingrediente-tag">Mel de Abelhas Nativas</span>
+                <span class="ingrediente-tag">Cebola Caramelizada</span>
+                <span class="ingrediente-tag">Alface Americana</span>
+                <span class="ingrediente-tag">Tomate Heirloom</span>
+                <span class="ingrediente-tag">Maionese da Casa</span>
+                <span class="ingrediente-tag">Manteiga de Ervas</span>
+              </div>
+            </div>
+
+            <div class="info-boxes">
+              <div class="info-box"><p class="info-box-label">Preparo</p><p class="info-box-valor">~18 minutos</p></div>
+              <div class="info-box"><p class="info-box-label">Acompanha</p><p class="info-box-valor">Batata Rústica</p></div>
+              <div class="info-box"><p class="info-box-label">Calorias</p><p class="info-box-valor">~820 kcal</p></div>
+              <div class="info-box"><p class="info-box-label">Contém</p><p class="info-box-valor">Glúten · Leite</p></div>
+            </div>
+
+            <div class="detalhe-actions">
+              <button class="btn-pedido"><i class="bi bi-bag-plus me-2"></i>Adicionar ao Pedido</button>
+              <a href="./index.html#cardapio" class="btn-bistro-outline"><i class="bi bi-arrow-left me-2"></i>Voltar ao Cardápio</a>
+            </div>
+
+            <p class="detalhe-nota">
+              <i class="bi bi-info-circle me-1" style="color:var(--cor-dourado)"></i>
+              Pedidos para delivery têm taxa de R$ 8,00 dentro de 5km. Retirada no local sem custo adicional.
+            </p>
+          </div>
+
+        </div><!-- /detalhe-grid -->
+
+        <!-- Sugestões -->
+        <div class="mt-5 pt-4">
+          <span class="section-label">— Sugestões —</span>
+          <h2 class="section-title">Você Também Pode Gostar</h2>
+          <hr class="section-divider left">
+
+          <div class="sugestoes-grid">
+
+            <article class="prato-card">
+              <div class="prato-card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400&q=70" alt="Pizza Margherita" loading="lazy">
+                <span class="prato-badge">R$ 68,00</span>
+              </div>
+              <div class="prato-card-body">
+                <p class="prato-categoria">Pizzas</p>
+                <h3 class="prato-nome">Pizza Margherita Clássica</h3>
+                <div class="prato-footer">
+                  <div class="prato-preco">R$ 68,00</div>
+                  <a href="./selecionado.html" class="btn-bistro btn-sm">Ver</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="prato-card">
+              <div class="prato-card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1476124369491-e7addf5db371?w=400&q=70" alt="Risoto de Funghi" loading="lazy">
+                <span class="prato-badge">R$ 79,00</span>
+              </div>
+              <div class="prato-card-body">
+                <p class="prato-categoria">Massas & Risotos</p>
+                <h3 class="prato-nome">Risoto de Funghi Porcini</h3>
+                <div class="prato-footer">
+                  <div class="prato-preco">R$ 79,00</div>
+                  <a href="./selecionado.html" class="btn-bistro btn-sm">Ver</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="prato-card">
+              <div class="prato-card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=400&q=70" alt="Crème Brûlée" loading="lazy">
+                <span class="prato-badge">R$ 34,00</span>
+              </div>
+              <div class="prato-card-body">
+                <p class="prato-categoria">Sobremesas</p>
+                <h3 class="prato-nome">Crème Brûlée de Baunilha</h3>
+                <div class="prato-footer">
+                  <div class="prato-preco">R$ 34,00</div>
+                  <a href="./selecionado.html" class="btn-bistro btn-sm">Ver</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="prato-card">
+              <div class="prato-card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=400&q=70" alt="Costela ao Forno" loading="lazy">
+                <span class="prato-badge">R$ 128,00</span>
+              </div>
+              <div class="prato-card-body">
+                <p class="prato-categoria">Carnes</p>
+                <h3 class="prato-nome">Costela ao Forno Lento</h3>
+                <div class="prato-footer">
+                  <div class="prato-preco">R$ 128,00</div>
+                  <a href="./selecionado.html" class="btn-bistro btn-sm">Ver</a>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Coluna info -->
+        <div>
+          <p class="footer-brand">Bistrô da Serra</p>
+          <p class="footer-tagline">Cozinha Artesanal desde 2012</p>
+          <p class="footer-address">
+            <strong>Endereço</strong><br>
+            Rua das Araucárias, 847<br>
+            Centro — Gramado, RS<br>
+            CEP 95670-000
+          </p>
+          <p class="footer-address mt-3">
+            <strong>Funcionamento</strong><br>
+            Ter–Dom: 12h às 23h<br>
+            Segundas: Fechado
+          </p>
+        </div>
+
+        <!-- Colunas direita -->
+        <div class="footer-cols-right">
+          <div>
+            <p class="footer-heading">Páginas</p>
+            <a href="./index.html#inicio" class="footer-link">Início</a>
+            <a href="./index.html#cardapio" class="footer-link">Cardápio</a>
+            <a href="./index.html#depoimentos" class="footer-link">Depoimentos</a>
+            <a href="./selecionado.html" class="footer-link">Detalhes do Prato</a>
+          </div>
+          <div>
+            <p class="footer-heading">Contato</p>
+            <p class="footer-address">
+              <i class="bi bi-telephone me-2" style="color:var(--cor-dourado)"></i>(54) 3286-4721<br>
+              <i class="bi bi-whatsapp me-2" style="color:var(--cor-dourado)"></i>(54) 99874-3210<br>
+              <i class="bi bi-envelope me-2" style="color:var(--cor-dourado)"></i>contato@bistrodaserra.com.br
+            </p>
+            <p class="footer-heading mt-3">Redes Sociais</p>
+            <div class="footer-social">
+              <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+              <a href="#" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; 2025 Bistrô da Serra — Todos os direitos reservados.</p>
+        <p class="mb-0">Desenvolvido com <i class="bi bi-heart-fill" style="color:var(--cor-dourado)"></i> e CSS Grid</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Menu mobile toggle
+    const toggler = document.getElementById('menuToggler');
+    const menu = document.getElementById('menuNav');
+
+    toggler.addEventListener('click', () => {
+      const aberto = menu.classList.toggle('aberto');
+      toggler.setAttribute('aria-expanded', aberto);
+    });
+
+    menu.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        menu.classList.remove('aberto');
+        toggler.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Botão pedido
+    const btnPedido = document.querySelector('.btn-pedido');
+    if (btnPedido) {
+      btnPedido.addEventListener('click', function () {
+        const original = this.innerHTML;
+        this.innerHTML = '<i class="bi bi-check-lg me-2"></i>Adicionado!';
+        this.style.background = '#4caf50';
+        this.disabled = true;
+        setTimeout(() => { this.innerHTML = original; this.style.background = ''; this.disabled = false; }, 2000);
+      });
+    }
+  </script>
+</body>
+</html>

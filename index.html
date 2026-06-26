@@ -1,0 +1,308 @@
+<!-- ============================================================
+     index.html — Bistrô da Serra · Página Principal
+     ============================================================ -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bistrô da Serra — Cozinha artesanal com ingredientes da região serrana.">
+  <title>Bistrô da Serra — Cardápio</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar-bistro" id="inicio" aria-label="Navegação principal">
+    <div class="container">
+      <div class="navbar-inner">
+        <a class="navbar-brand" href="./index.html">
+          <i class="bi bi-egg-fried"></i>
+          <div>Bistrô da Serra<span>Cozinha Artesanal</span></div>
+        </a>
+
+        <button class="navbar-toggler" id="menuToggler" aria-label="Abrir menu" aria-expanded="false" aria-controls="menuNav">
+          <i class="bi bi-list"></i>
+        </button>
+
+        <ul class="nav-menu" id="menuNav">
+          <li><a class="nav-link" href="#inicio">Início</a></li>
+          <li><a class="nav-link" href="#cardapio">Cardápio</a></li>
+          <li><a class="nav-link" href="#depoimentos">Depoimentos</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" aria-label="Destaque do restaurante">
+      <div class="hero-content">
+        <p class="hero-eyebrow">✦ Serra Gaúcha, RS</p>
+        <h1 class="hero-title">Os Melhores Pratos<br><em>da Região</em></h1>
+        <p class="hero-sub">
+          Ingredientes frescos, colhidos na Serra, transformados em experiências
+          que você vai querer repetir toda semana.
+        </p>
+        <a href="#cardapio" class="btn-bistro btn-lg">
+          Ver Cardápio &nbsp;<i class="bi bi-arrow-down"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- CARDÁPIO -->
+    <section class="cardapio-section" id="cardapio" aria-label="Cardápio de pratos">
+      <div class="container">
+        <div class="text-center mb-2">
+          <span class="section-label">— Nosso Cardápio —</span>
+          <h2 class="section-title">Pratos que Contam Histórias</h2>
+        </div>
+        <hr class="section-divider">
+
+        <div class="cardapio-grid">
+
+          <!-- Card 1 -->
+          <article class="prato-card">
+            <div class="prato-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=75" alt="Hambúrguer Artesanal da Serra" loading="lazy">
+              <span class="prato-badge">R$ 52,00</span>
+            </div>
+            <div class="prato-card-body">
+              <p class="prato-categoria">Lanches</p>
+              <h3 class="prato-nome">Hambúrguer Artesanal da Serra</h3>
+              <p class="prato-desc">Blend de costela e acém moído na hora, queijo brie derretido, geleia de pimenta e cebola caramelizada no brioche tostado.</p>
+              <div class="prato-footer">
+                <div class="prato-preco">R$ 52,00<small>por unidade</small></div>
+                <a href="./selecionado.html" class="btn-bistro btn-sm">Ver detalhes</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="prato-card">
+            <div class="prato-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=600&q=75" alt="Pizza Margherita Clássica" loading="lazy">
+              <span class="prato-badge">R$ 68,00</span>
+            </div>
+            <div class="prato-card-body">
+              <p class="prato-categoria">Pizzas</p>
+              <h3 class="prato-nome">Pizza Margherita Clássica</h3>
+              <p class="prato-desc">Molho de tomate San Marzano, mussarela de búfala fresca, manjericão colhido na hora e fio de azeite extravirgem.</p>
+              <div class="prato-footer">
+                <div class="prato-preco">R$ 68,00<small>média (8 fatias)</small></div>
+                <a href="./selecionado.html" class="btn-bistro btn-sm">Ver detalhes</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="prato-card">
+            <div class="prato-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1476124369491-e7addf5db371?w=600&q=75" alt="Risoto de Funghi Porcini" loading="lazy">
+              <span class="prato-badge">R$ 79,00</span>
+            </div>
+            <div class="prato-card-body">
+              <p class="prato-categoria">Massas & Risotos</p>
+              <h3 class="prato-nome">Risoto de Funghi Porcini</h3>
+              <p class="prato-desc">Arroz arbóreo cremoso com funghi porcini hidratado em vinho branco, manteiga de ervas e parmesão Reggiano envelhecido.</p>
+              <div class="prato-footer">
+                <div class="prato-preco">R$ 79,00<small>porção individual</small></div>
+                <a href="./selecionado.html" class="btn-bistro btn-sm">Ver detalhes</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="prato-card">
+            <div class="prato-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=600&q=75" alt="Salmão com Crosta de Ervas" loading="lazy">
+              <span class="prato-badge">R$ 96,00</span>
+            </div>
+            <div class="prato-card-body">
+              <p class="prato-categoria">Peixes & Frutos do Mar</p>
+              <h3 class="prato-nome">Salmão com Crosta de Ervas</h3>
+              <p class="prato-desc">Filé de salmão norueguês grelhado com crosta de ervas finas, purê de batata-baroa e legumes salteados na manteiga clarificada.</p>
+              <div class="prato-footer">
+                <div class="prato-preco">R$ 96,00<small>porção individual</small></div>
+                <a href="./selecionado.html" class="btn-bistro btn-sm">Ver detalhes</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="prato-card">
+            <div class="prato-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600&q=75" alt="Costela ao Forno Lento" loading="lazy">
+              <span class="prato-badge">R$ 128,00</span>
+            </div>
+            <div class="prato-card-body">
+              <p class="prato-categoria">Carnes</p>
+              <h3 class="prato-nome">Costela ao Forno Lento</h3>
+              <p class="prato-desc">Costela bovina temperada em chimichurri da casa, assada por 12 horas até desfia no garfo. Acompanha farofa crocante e vinagrete artesanal.</p>
+              <div class="prato-footer">
+                <div class="prato-preco">R$ 128,00<small>porção para 2</small></div>
+                <a href="./selecionado.html" class="btn-bistro btn-sm">Ver detalhes</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="prato-card">
+            <div class="prato-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=600&q=75" alt="Crème Brûlée de Baunilha" loading="lazy">
+              <span class="prato-badge">R$ 34,00</span>
+            </div>
+            <div class="prato-card-body">
+              <p class="prato-categoria">Sobremesas</p>
+              <h3 class="prato-nome">Crème Brûlée de Baunilha</h3>
+              <p class="prato-desc">Creme de baunilha de Madagascar com casquinha de açúcar caramelizado na hora, servido com frutas vermelhas frescas e folha de hortelã.</p>
+              <div class="prato-footer">
+                <div class="prato-preco">R$ 34,00<small>porção individual</small></div>
+                <a href="./selecionado.html" class="btn-bistro btn-sm">Ver detalhes</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <div class="gap-divider"></div>
+
+    <!-- DEPOIMENTOS -->
+    <section class="depoimentos-section" id="depoimentos" aria-label="Depoimentos de clientes">
+      <div class="container">
+        <div class="text-center mb-2">
+          <span class="section-label">— O que dizem nossos clientes —</span>
+          <h2 class="section-title">Experiências que Ficam</h2>
+        </div>
+        <hr class="section-divider">
+
+        <div class="depoimentos-grid">
+
+          <div class="depo-card">
+            <span class="depo-aspas">"</span>
+            <p class="depo-texto">A costela ao forno lento é simplesmente inesquecível. Nunca pensei que um prato com tão poucos ingredientes pudesse ter tanta profundidade de sabor. Já fui três vezes este mês!</p>
+            <div class="depo-autor">
+              <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=80&q=80" alt="Rodrigo Almeida" class="depo-avatar">
+              <div>
+                <p class="depo-nome">Rodrigo Almeida</p>
+                <p class="depo-local">Gramado, RS</p>
+                <p class="estrelas mb-0"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="depo-card">
+            <span class="depo-aspas">"</span>
+            <p class="depo-texto">O ambiente é aconchegante, o atendimento é impecável e os pratos chegam com uma apresentação de chef estrelado. O risoto de funghi é o melhor que já comi no Brasil, sem exagero.</p>
+            <div class="depo-autor">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&q=80" alt="Marina Ferreira" class="depo-avatar">
+              <div>
+                <p class="depo-nome">Marina Ferreira</p>
+                <p class="depo-local">Porto Alegre, RS</p>
+                <p class="estrelas mb-0"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="depo-card">
+            <span class="depo-aspas">"</span>
+            <p class="depo-texto">Vim de São Paulo especialmente para conhecer o Bistrô da Serra. Valeu cada quilômetro. O hambúrguer artesanal e o crème brûlée são uma combinação perfeita para terminar qualquer dia.</p>
+            <div class="depo-autor">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&q=80" alt="Carlos Eduardo" class="depo-avatar">
+              <div>
+                <p class="depo-nome">Carlos Eduardo</p>
+                <p class="depo-local">São Paulo, SP</p>
+                <p class="estrelas mb-0"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i></p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Coluna info -->
+        <div>
+          <p class="footer-brand">Bistrô da Serra</p>
+          <p class="footer-tagline">Cozinha Artesanal desde 2012</p>
+          <p class="footer-address">
+            <strong>Endereço</strong><br>
+            Rua das Araucárias, 847<br>
+            Centro — Gramado, RS<br>
+            CEP 95670-000
+          </p>
+          <p class="footer-address mt-3">
+            <strong>Funcionamento</strong><br>
+            Ter–Dom: 12h às 23h<br>
+            Segundas: Fechado
+          </p>
+        </div>
+
+        <!-- Colunas direita: navegação + contato -->
+        <div class="footer-cols-right">
+          <div>
+            <p class="footer-heading">Páginas</p>
+            <a href="#inicio" class="footer-link">Início</a>
+            <a href="#cardapio" class="footer-link">Cardápio</a>
+            <a href="#depoimentos" class="footer-link">Depoimentos</a>
+            <a href="./selecionado.html" class="footer-link">Detalhes do Prato</a>
+          </div>
+          <div>
+            <p class="footer-heading">Contato</p>
+            <p class="footer-address">
+              <i class="bi bi-telephone me-2" style="color:var(--cor-dourado)"></i>(54) 3286-4721<br>
+              <i class="bi bi-whatsapp me-2" style="color:var(--cor-dourado)"></i>(54) 99874-3210<br>
+              <i class="bi bi-envelope me-2" style="color:var(--cor-dourado)"></i>contato@bistrodaserra.com.br
+            </p>
+            <p class="footer-heading mt-3">Redes Sociais</p>
+            <div class="footer-social">
+              <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+              <a href="#" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; 2025 Bistrô da Serra — Todos os direitos reservados.</p>
+        <p class="mb-0">Desenvolvido com <i class="bi bi-heart-fill" style="color:var(--cor-dourado)"></i> e CSS Grid</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Menu mobile toggle
+    const toggler = document.getElementById('menuToggler');
+    const menu = document.getElementById('menuNav');
+
+    toggler.addEventListener('click', () => {
+      const aberto = menu.classList.toggle('aberto');
+      toggler.setAttribute('aria-expanded', aberto);
+    });
+
+    // Fecha menu ao clicar em link
+    menu.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        menu.classList.remove('aberto');
+        toggler.setAttribute('aria-expanded', 'false');
+      });
+    });
+  </script>
+</body>
+</html>
